@@ -1,0 +1,16 @@
+set1 = set()
+set1.add(1)
+set1.add(1)
+set1.add(2)
+set1.add(3)
+print (set1)
+
+set2 = set()
+set2.add(2)
+set2.add(3)
+set2.add(6)
+set2.add(7)
+print (f"set1 | set2: {set1 | set2}")
+print (f"set1 & set2: {set1 & set2}")
+print (f"set2 - set1: {set2 - set1}")
+
