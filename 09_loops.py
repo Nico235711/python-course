@@ -21,3 +21,15 @@ print("Explorando el while loop")
 while (iterator < 10):
     print(iterator, end=" ")
     iterator += 1
+
+iterator = 0
+print("\nRompiendo el while loop")
+while (iterator < 10):
+    if (iterator == 5): 
+        print(f"El valor final de iterator es {iterator}")
+        break
+    iterator += 1
+
+my_dict = {"apples": 3, "oranges": 5, "bananas": 10}
+for key, value in my_dict.items():
+    print(f"La key '{key}' esta asociada al valor '{value}'")
