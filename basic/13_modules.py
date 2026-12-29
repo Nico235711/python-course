@@ -1,5 +1,5 @@
 # import my_functions_module
-from my_functions_module import *
+from basic.my_functions_module import *
 
 print("Usando módulos creados por el usuario")
 module_introduction()
