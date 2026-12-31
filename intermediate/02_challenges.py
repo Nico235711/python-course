@@ -100,8 +100,13 @@ sin usar funciones propias del lenguaje que lo hagan de forma automática.
 print("=========== Invirtiendo cadenas ===========")
 
 def reverse_str(str):
-    pass
+    # return "".join(reversed(str))
+    reversed_str = ""
+    for letter in str:
+        reversed_str = letter + reversed_str
+    return reversed_str
 
-result = reverse_str("Hola")
-print(f)
+str = input("Ingrese la cadena de caracteres que quieres revertir: ")
+result = reverse_str(str)
+print(f"{str} al reves es: {result}")
 print("==============================")
