@@ -32,15 +32,76 @@ verdadero o falso (Bool) según sean o no anagramas.
 - Dos palabras exactamente iguales no son anagrama.
 """
 
-print("=========== ¿Es un anagrama? ===========")
+# print("=========== ¿Es un anagrama? ===========")
 
-def is_anagram(str1, str2):
-    s1 = str1.lower()
-    s2 = str2.lower()
-    if (s1 == s2): return False
-    return sorted(s1) == sorted(s2)
+# def is_anagram(str1, str2):
+#     s1 = str1.lower()
+#     s2 = str2.lower()
+#     if (s1 == s2): return False
+#     return sorted(s1) == sorted(s2)
 
-result = is_anagram("roma", "ROMA")
-print(f"El resultado es: {result}")
-result = is_anagram("roma", "amor")
-print(f"El resultado es: {result}")
+# result = is_anagram("roma", "ROMA")
+# print(f"El resultado es: {result}")
+# result = is_anagram("roma", "amor")
+# print(f"El resultado es: {result}")
+# print("==============================")
+
+"""
+Escribe un programa que imprima los 50 primeros números de la sucesión
+de Fibonacci empezando en 0.
+- La serie Fibonacci se compone por una sucesión de números en
+la que el siguiente siempre es la suma de los dos anteriores.
+0, 1, 1, 2, 3, 5, 8, 13...
+"""
+
+# print("=========== La sucesión de fibonacci ===========")
+
+# def fibonacci():
+#     fibonacci_list = [0, 1]
+#     first_member = 0
+#     second_member = 1
+#     print(first_member, second_member, end=", ")
+#     for i in range(2, 50):
+#         fibonacci_list.append(fibonacci_list[i - 1] + fibonacci_list[i - 2])
+#         sum = first_member + second_member
+#         first_member = second_member
+#         second_member = sum
+#         print(sum, end=", ")
+#     print(fibonacci_list)
+
+# fibonacci()
+# print("==============================")
+
+"""
+Escribe un programa que se encargue de comprobar si un número es o no primo.
+Hecho esto, imprime los números primos entre 1 y 100.
+"""
+
+# print("=========== ¿Es un número? ===========")
+
+# def is_prime(number):
+#     if (number <= 1): return
+#     divisor = 2
+#     for i in range(2, number):
+#         if (number % i == 0):
+#             divisor += 1
+#     return True if divisor == 2 else False
+
+# for i in range(1, 101):
+#     print(f"{i} es un número primo? {is_prime(i)}")
+# print("==============================")
+
+"""
+Crea un programa que invierta el orden de una cadena de texto
+sin usar funciones propias del lenguaje que lo hagan de forma automática.
+- Si le pasamos "Hola mundo" nos retornaría "odnum aloH"
+"""
+
+print("=========== Invirtiendo cadenas ===========")
+
+def reverse_str(str):
+    pass
+
+result = reverse_str("Hola")
+print(f)
+print("==============================")
