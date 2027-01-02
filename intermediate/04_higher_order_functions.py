@@ -25,8 +25,20 @@ print(f"10 + 10 = {sum_ten()}")
 
 numbers = [1, 2, 3, 4, 5]
 
+### Map ###
+
 result = list(map(lambda number: number * 2, numbers))
 print(f"El resultado es: {result}")
 
+### Filter ###
+
 result = list(filter(lambda number: number % 2 == 0, numbers))
 print(f"El resultado es: {result}")
+
+### Reduce ###
+from functools import reduce
+
+def multiply(accumulator, number):
+    return accumulator + number
+
+print(f"El resultado del reduce es: {reduce(multiply, numbers)}")
